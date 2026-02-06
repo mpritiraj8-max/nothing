@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Rose Day My Love 🌹</title>
+
+<style>
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+background: linear-gradient(135deg, #ffe6eb, #fff6d5);
+text-align:center;
+color:#333;
+}
+.section{
+min-height:100vh;
+padding:40px 20px;
+display:none;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+.section.active{display:flex;}
+.box{
+background:white;
+padding:25px;
+border-radius:18px;
+max-width:420px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+button{
+padding:12px 22px;
+margin:10px;
+border:none;
+border-radius:25px;
+font-size:16px;
+cursor:pointer;
+background:#ff6f91;
+color:white;
+}
+button:hover{opacity:0.9;}
+.small-yes{
+position:fixed;
+top:10px;
+left:10px;
+font-size:12px;
+color:#ff4d6d;
+}
+img{
+max-width:260px;
+border-radius:18px;
+margin:15px 0;
+}
+ul{text-align:left;}
+</style>
+</head>
+
+<body>
+
+<div class="small-yes">yes 🤍</div>
+
+<!-- Phase 1 -->
+<div class="section active" id="p1">
+<div class="box">
+<h2>Happy Rose Day My Love 🌹</h2>
+<p>This is not just a page… it’s a feeling 💗</p>
+<button onclick="next(2)">Next</button>
+</div>
+</div>
+
+<!-- Phase 2 -->
+<div class="section" id="p2">
+<div class="box">
+<h2>Do you love me? 🐾</h2>
+<img src="dog.jpg">
+<button onclick="noClick()">No</button>
+<button onclick="noClick()">No</button>
+<p>(No bola na… phir dekho tum 😌)</p>
+</div>
+</div>
+
+<!-- Phase 3 -->
+<div class="section" id="p3">
+<div class="box">
+<h2>Meet Guddu 🐱</h2>
+<p>This cat’s name is <b>Guddu</b>.</p>
+<p>Always cute. Always yours. Just like me 😉</p>
+<img src="cat.jpg">
+<button onclick="next(4)">Next</button>
+</div>
+</div>
+
+<!-- Phase 4 -->
+<div class="section" id="p4">
+<div class="box">
+<h2>Why I Love You 🤍</h2>
+<ul>
+<li>You make me calm</li>
+<li>You understand me silently</li>
+<li>Your smile heals</li>
+<li>You make life beautiful</li>
+<li>You believe in me</li>
+<li>You are my comfort</li>
+<li>You accept me fully</li>
+<li>You feel like home</li>
+</ul>
+<button onclick="next(5)">Next</button>
+</div>
+</div>
+
+<!-- Phase 5 -->
+<div class="section" id="p5">
+<div class="box">
+<h2>Little Memories 💭</h2>
+<p>Random talks… silly laughs… quiet moments…</p>
+<p>These are my favorite parts of us.</p>
+<button onclick="next(6)">Next</button>
+</div>
+</div>
+
+<!-- Phase 6 -->
+<div class="section" id="p6">
+<div class="box">
+<h2>A Promise 🌻</h2>
+<p>
+Valentine’s Week may begin,<br><br>
+but I don’t need a special day to choose you.<br><br>
+With you, every ordinary moment becomes special.<br><br>
+I don’t have a rose today,<br>
+so let this sunflower speak for me.<br><br>
+You complete my world.<br><br>
+Love you 🤍
+</p>
+<img src="flowers.jpeg">
+<button onclick="next(7)">Next</button>
+</div>
+</div>
+
+<!-- Phase 7 -->
+<div class="section" id="p7">
+<div class="box">
+<h2>Happy Rose Day 🌹</h2>
+<p>If this made you smile even once…</p>
+<p>Then I’ve already won 💖</p>
+</div>
+</div>
+
+<script>
+function next(n){
+document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+document.getElementById('p'+n).classList.add('active');
+}
+function noClick(){ next(3); }
+</script>
+
+</body>
+</html>
